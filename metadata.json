@@ -1,0 +1,8 @@
+{
+  "name": " Secure Call Biometric Guard",
+  "description": "A high-fidelity phone application simulation that enforces biometric authentication for protected 'personal' contacts before allowing calls to be answered.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
